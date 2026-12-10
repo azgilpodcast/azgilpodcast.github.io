@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="index.html">Home</a>
+    <div id="content"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script>
+async function loadArticle() {
+    const path = new URLSearchParams(location.search).get("path");
+
+    if (!path) return;
+
+    const response = await fetch(path);
+    const markdown = await response.text();
+
+    document.getElementById("content").innerHTML =
+        marked.parse(markdown);
+}
+loadArticle();
+    </script>
+</body>
+</html>

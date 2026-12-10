@@ -1,9 +1,35 @@
 <!DOCTYPE html>
 <html>
-	<head>
-		<title>Hello</title>
-	</head>
-	<body>
-		<h1>Coming soon...</h1>
-	</body>
+<head>
+    <title>My Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="index.html">Home</a>
+    <div id="articles"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script>
+
+const ARTICLES_FILE = "articles.json";
+
+async function loadArticles() {
+    const response = await fetch(ARTICLES_FILE);
+    const articles = await response.json();
+
+    const container = document.getElementById("articles");
+
+    container.innerHTML = articles.map(article => `
+        <article>
+            <a href="article.html?path=${encodeURIComponent(article.path)}">
+                ${article.title}
+            </a>
+            <small>${article.category} · ${article.date}</small>
+        </article>
+    `).join("");
+}
+loadArticles();
+    </script>
+</body>
 </html>

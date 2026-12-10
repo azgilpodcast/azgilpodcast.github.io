@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Linear Algebra",
+    "category": "Mathematics",
+    "date": "2026-12-10",
+    "path": "articles/math/linear.md"
+  },
+  {
+    "title": "Algorithms",
+    "category": "Computer Science",
+    "date": "2026-12-09",
+    "path": "articles/computer/algo.md"
+  }
+]
