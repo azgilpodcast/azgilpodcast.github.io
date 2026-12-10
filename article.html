@@ -1,13 +1,39 @@
 <!DOCTYPE html>
-<html>
+<html lang="fa" dir="rtl">
 <head>
-    <title>My Blog</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="یادداشت‌هایی درباره‌ی علم، هنر و گیلان">
+    <title>ازگیل</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <a href="index.html">Home</a>
-    <div id="content"></div>
+    <header class="header">
+        <a href="#" class="logo">ازگیل<span>.</span></a>
+
+        <nav>
+            <a href="index.html#articles">نوشته‌ها</a>
+            <a href="index.html#about">درباره</a>
+            <a href="index.html#categories">موضوعات</a>
+        </nav>
+
+        <span class="header-note">اندیشه، هنر، زندگی</span>
+    </header>
+
+    <main>
+	    <div id="content"></div>
+    </main>
+
+    <footer>
+        <a href="#" class="logo">AZGIL<span>.</span></a>
+        <p>ساخته‌شده با کنجکاوی و کمی عشق به سبز.</p>
+        <span>© ۱۴۰۵</span>
+    </footer>
+
 
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <script>
@@ -24,5 +50,7 @@ async function loadArticle() {
 }
 loadArticle();
     </script>
+
 </body>
 </html>
+

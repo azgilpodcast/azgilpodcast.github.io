@@ -1,14 +1,16 @@
 [
   {
-    "title": "Linear Algebra",
-    "category": "Mathematics",
+    "title": "جبر خطی",
+    "category": "ریاضیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب حبر خطی صحبت کنیم",
     "date": "2026-12-10",
     "path": "articles/math/linear.md"
   },
   {
-    "title": "Algorithms",
-    "category": "Computer Science",
+    "title": "الگوریتم",
+    "category": "علوم کامپیوتر",
     "date": "2026-12-09",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب حبر خطی صحبت کنیم",
     "path": "articles/computer/algo.md"
   }
 ]

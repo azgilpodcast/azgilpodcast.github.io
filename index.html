@@ -1,13 +1,84 @@
 <!DOCTYPE html>
-<html>
+<html lang="fa" dir="rtl">
 <head>
-    <title>My Blog</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="یادداشت‌هایی درباره‌ی علم، هنر و گیلان">
+    <title>ازگیل</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <a href="index.html">Home</a>
-    <div id="articles"></div>
+    <header class="header">
+        <a href="#" class="logo">ازگیل<span>.</span></a>
+
+        <nav>
+            <a href="#articles">نوشته‌ها</a>
+            <a href="#about">درباره</a>
+            <a href="#categories">موضوعات</a>
+        </nav>
+
+        <span class="header-note">اندیشه، هنر، زندگی</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <span class="eyebrow">یک گوشه از جهان، با نگاهی متفاوت</span>
+
+            <h1>برای چیزهایی که<br>ارزش <span>فکر کردن</span> دارند.</h1>
+
+            <p>
+                از دنیای کامپیوتر و ریاضیات تا هنر، ادبیات
+                و طبیعت همیشه‌سبز گیلان.
+            </p>
+
+            <a href="#articles" class="hero-link">خواندن نوشته‌ها ←</a>
+
+            <div class="hero-decoration">01 / 26</div>
+        </section>
+
+        <section class="categories" id="categories">
+            <span>آنچه درباره‌اش می‌نویسیم</span>
+            <div>
+                <a href="#">کامپیوتر و ریاضیات</a>
+                <a href="#">هنر و ادبیات</a>
+                <a href="#">گیلان و طبیعت</a>
+                <a href="#">اندیشه و فلسفه</a>
+            </div>
+        </section>
+
+        <section class="articles" id="articles">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">از دفتر یادداشت ما</span>
+                    <h2>تازه‌ترین نوشته‌ها</h2>
+                </div>
+                <span class="muted">01 — 03</span>
+            </div>
+
+
+        </section>
+
+        <section class="about" id="about">
+            <span class="eyebrow">کمی درباره‌ی ما</span>
+            <h2>کنجکاوی، نقطه‌ی شروع همه‌چیز است.</h2>
+            <p>
+                اینجا فضایی برای پرسیدن، آموختن و به اشتراک گذاشتن
+                است؛ جایی میان منطق کامپیوتر، لطافت هنر و
+                سبزی طبیعت گیلان.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#" class="logo">AZGIL<span>.</span></a>
+        <p>ساخته‌شده با کنجکاوی و کمی عشق به سبز.</p>
+        <span>© ۱۴۰۵</span>
+    </footer>
+
 
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <script>
@@ -21,15 +92,24 @@ async function loadArticles() {
     const container = document.getElementById("articles");
 
     container.innerHTML = articles.map(article => `
-        <article>
-            <a href="article.html?path=${encodeURIComponent(article.path)}">
-                ${article.title}
-            </a>
-            <small>${article.category} · ${article.date}</small>
-        </article>
+
+	<article class="article">
+	<span class="article-number">-</span>
+                <div>
+		    <span class="article-category">${article.category}</span>
+		    <h3><a href="article.html?path=${encodeURIComponent(article.path)}">${article.title}</a></h3>
+		    <p>
+		    ${article.desc}
+		    </p>
+                </div>
+		<span class="article-date">${article.date}</span>
+            </article>
+
     `).join("");
 }
 loadArticles();
     </script>
+
 </body>
 </html>
+
