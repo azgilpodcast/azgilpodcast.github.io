@@ -306,10 +306,29 @@ footer {
     color: white;
     cursor: default;
 }
+#search {
+    margin: 20px 0;
+}
 
-/* Mobile */
-@media (max-width: 480px) {
-    
+#search-input {
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    padding: 10px 14px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    background: transparent;
+    color: inherit;
+    font: inherit;
+
+    direction: rtl;
+}
+
+#search-input:focus {
+    outline: none;
+    border-color: #387a50;
 }
 
 /* Tablet */

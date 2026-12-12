@@ -4,6 +4,7 @@ const ARTICLES_PER_PAGE = 5;
 
 let articles = [];
 let filtered = articles;
+let searchQuery = "";
 
 async function getArticles() {
 	const response = await fetch(ARTICLES_FILE);
@@ -39,7 +40,18 @@ function paginateArticles(page = 1) {
 
 function renderArticles(category = null, page = 1) {
 	const container = document.getElementById("articles");
+	
 	filtered = category ? articles.filter(article => article.category == category) : articles;
+	
+	if (searchQuery) {
+		
+	const query = searchQuery.trim().toLocaleLowerCase("fa");
+	filtered = filtered.filter(article =>
+        article.title.toLocaleLowerCase("fa").includes(query) ||
+        article.category.toLocaleLowerCase("fa").includes(query)
+        );
+	}
+	
 	const pagination = document.getElementById("pagination");
 	const result = paginateArticles(page);
 	container.innerHTML = result.articles.map(article => `
@@ -119,3 +131,4 @@ async function loadArticles() {
 		console.log(error);
 	}
 }
+
