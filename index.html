@@ -41,24 +41,21 @@
         </section>
 
         <section class="categories" id="categories">
-            <span>آنچه درباره‌اش می‌نویسیم</span>
             <div>
-                <a href="#">کامپیوتر و ریاضیات</a>
-                <a href="#">هنر و ادبیات</a>
-                <a href="#">گیلان و طبیعت</a>
-                <a href="#">اندیشه و فلسفه</a>
+		    <a onclick="renderArticles()">همه</a>
             </div>
         </section>
 
-        <section class="articles" id="articles">
+
+        <section class="articles">
+	<h2 id="catLabel">همه‌ی نوشته‌ها</h2>
             <div class="section-heading">
                 <div>
                     <span class="eyebrow">از دفتر یادداشت ما</span>
-                    <h2>تازه‌ترین نوشته‌ها</h2>
                 </div>
-                <span class="muted">01 — 03</span>
             </div>
-
+	    <div id="articles">
+	    </div>
 
         </section>
 
@@ -81,33 +78,9 @@
 
 
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="scripts.js"></script>
     <script>
-
-const ARTICLES_FILE = "articles.json";
-
-async function loadArticles() {
-    const response = await fetch(ARTICLES_FILE);
-    const articles = await response.json();
-
-    const container = document.getElementById("articles");
-
-    container.innerHTML = articles.map(article => `
-
-	<article class="article">
-	<span class="article-number">-</span>
-                <div>
-		    <span class="article-category">${article.category}</span>
-		    <h3><a href="article.html?path=${encodeURIComponent(article.path)}">${article.title}</a></h3>
-		    <p>
-		    ${article.desc}
-		    </p>
-                </div>
-		<span class="article-date">${article.date}</span>
-            </article>
-
-    `).join("");
-}
-loadArticles();
+	    loadArticles();
     </script>
 
 </body>
