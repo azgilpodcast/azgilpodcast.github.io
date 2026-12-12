@@ -2,15 +2,701 @@
   {
     "title": "جبر خطی",
     "category": "ریاضیات",
-    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب حبر خطی صحبت کنیم",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب جبر خطی صحبت کنیم",
     "date": "2026-12-10",
     "path": "articles/math/linear.md"
   },
   {
     "title": "الگوریتم",
     "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب الگوریتم صحبت کنیم",
     "date": "2026-12-09",
-    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب حبر خطی صحبت کنیم",
     "path": "articles/computer/algo.md"
+  },
+  {
+    "title": "حساب دیفرانسیل و انتگرال",
+    "category": "ریاضیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب حساب دیفرانسیل و انتگرال صحبت کنیم",
+    "date": "2026-12-08",
+    "path": "articles/math/calculus.md"
+  },
+  {
+    "title": "نظریه گراف",
+    "category": "ریاضیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب نظریه گراف صحبت کنیم",
+    "date": "2026-12-07",
+    "path": "articles/math/graph-theory.md"
+  },
+  {
+    "title": "آمار و احتمال",
+    "category": "ریاضیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب آمار و احتمال صحبت کنیم",
+    "date": "2026-12-06",
+    "path": "articles/math/statistics.md"
+  },
+  {
+    "title": "ساختمان داده",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب ساختمان داده صحبت کنیم",
+    "date": "2026-12-05",
+    "path": "articles/computer/data-structures.md"
+  },
+  {
+    "title": "پایگاه داده",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب پایگاه داده صحبت کنیم",
+    "date": "2026-12-04",
+    "path": "articles/computer/database.md"
+  },
+  {
+    "title": "شبکه‌های کامپیوتری",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب شبکه‌های کامپیوتری صحبت کنیم",
+    "date": "2026-12-03",
+    "path": "articles/computer/networks.md"
+  },
+  {
+    "title": "هوش مصنوعی",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب هوش مصنوعی صحبت کنیم",
+    "date": "2026-12-02",
+    "path": "articles/computer/ai.md"
+  },
+  {
+    "title": "یادگیری ماشین",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب یادگیری ماشین صحبت کنیم",
+    "date": "2026-12-01",
+    "path": "articles/computer/machine-learning.md"
+  },
+  {
+    "title": "مکانیک کلاسیک",
+    "category": "فیزیک",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب مکانیک کلاسیک صحبت کنیم",
+    "date": "2026-11-30",
+    "path": "articles/physics/classical-mechanics.md"
+  },
+  {
+    "title": "الکترومغناطیس",
+    "category": "فیزیک",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب الکترومغناطیس صحبت کنیم",
+    "date": "2026-11-29",
+    "path": "articles/physics/electromagnetism.md"
+  },
+  {
+    "title": "نسبیت خاص",
+    "category": "فیزیک",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب نسبیت خاص صحبت کنیم",
+    "date": "2026-11-28",
+    "path": "articles/physics/special-relativity.md"
+  },
+  {
+    "title": "مکانیک کوانتومی",
+    "category": "فیزیک",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب مکانیک کوانتومی صحبت کنیم",
+    "date": "2026-11-27",
+    "path": "articles/physics/quantum-mechanics.md"
+  },
+  {
+    "title": "ترمودینامیک",
+    "category": "فیزیک",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب ترمودینامیک صحبت کنیم",
+    "date": "2026-11-26",
+    "path": "articles/physics/thermodynamics.md"
+  },
+  {
+    "title": "شیمی آلی",
+    "category": "شیمی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب شیمی آلی صحبت کنیم",
+    "date": "2026-11-25",
+    "path": "articles/chemistry/organic.md"
+  },
+  {
+    "title": "شیمی معدنی",
+    "category": "شیمی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب شیمی معدنی صحبت کنیم",
+    "date": "2026-11-24",
+    "path": "articles/chemistry/inorganic.md"
+  },
+  {
+    "title": "شیمی فیزیک",
+    "category": "شیمی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب شیمی فیزیک صحبت کنیم",
+    "date": "2026-11-23",
+    "path": "articles/chemistry/physical.md"
+  },
+  {
+    "title": "بیوشیمی",
+    "category": "شیمی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب بیوشیمی صحبت کنیم",
+    "date": "2026-11-22",
+    "path": "articles/chemistry/biochemistry.md"
+  },
+  {
+    "title": "ژنتیک",
+    "category": "زیست‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب ژنتیک صحبت کنیم",
+    "date": "2026-11-21",
+    "path": "articles/biology/genetics.md"
+  },
+  {
+    "title": "زیست‌شناسی سلولی",
+    "category": "زیست‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب زیست‌شناسی سلولی صحبت کنیم",
+    "date": "2026-11-20",
+    "path": "articles/biology/cell-biology.md"
+  },
+  {
+    "title": "اکولوژی",
+    "category": "زیست‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب اکولوژی صحبت کنیم",
+    "date": "2026-11-19",
+    "path": "articles/biology/ecology.md"
+  },
+  {
+    "title": "فیزیولوژی",
+    "category": "زیست‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب فیزیولوژی صحبت کنیم",
+    "date": "2026-11-18",
+    "path": "articles/biology/physiology.md"
+  },
+  {
+    "title": "ریزاقتصاد",
+    "category": "اقتصاد",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب ریزاقتصاد صحبت کنیم",
+    "date": "2026-11-17",
+    "path": "articles/economics/microeconomics.md"
+  },
+  {
+    "title": "کلان‌اقتصاد",
+    "category": "اقتصاد",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب کلان‌اقتصاد صحبت کنیم",
+    "date": "2026-11-16",
+    "path": "articles/economics/macroeconomics.md"
+  },
+  {
+    "title": "اقتصاد سنجی",
+    "category": "اقتصاد",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب اقتصاد سنجی صحبت کنیم",
+    "date": "2026-11-15",
+    "path": "articles/economics/econometrics.md"
+  },
+  {
+    "title": "مالیه",
+    "category": "اقتصاد",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب مالیه صحبت کنیم",
+    "date": "2026-11-14",
+    "path": "articles/economics/finance.md"
+  },
+  {
+    "title": "روان‌شناسی شناختی",
+    "category": "روان‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب روان‌شناسی شناختی صحبت کنیم",
+    "date": "2026-11-13",
+    "path": "articles/psychology/cognitive.md"
+  },
+  {
+    "title": "روان‌شناسی رشد",
+    "category": "روان‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب روان‌شناسی رشد صحبت کنیم",
+    "date": "2026-11-12",
+    "path": "articles/psychology/developmental.md"
+  },
+  {
+    "title": "روان‌شناسی اجتماعی",
+    "category": "روان‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب روان‌شناسی اجتماعی صحبت کنیم",
+    "date": "2026-11-11",
+    "path": "articles/psychology/social.md"
+  },
+  {
+    "title": "عصب‌شناسی",
+    "category": "روان‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب عصب‌شناسی صحبت کنیم",
+    "date": "2026-11-10",
+    "path": "articles/psychology/neuroscience.md"
+  },
+  {
+    "title": "تاریخ ایران باستان",
+    "category": "تاریخ",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب تاریخ ایران باستان صحبت کنیم",
+    "date": "2026-11-09",
+    "path": "articles/history/ancient-iran.md"
+  },
+  {
+    "title": "تاریخ اسلام",
+    "category": "تاریخ",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب تاریخ اسلام صحبت کنیم",
+    "date": "2026-11-08",
+    "path": "articles/history/islamic-history.md"
+  },
+  {
+    "title": "تاریخ معاصر ایران",
+    "category": "تاریخ",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب تاریخ معاصر ایران صحبت کنیم",
+    "date": "2026-11-07",
+    "path": "articles/history/contemporary-iran.md"
+  },
+  {
+    "title": "تاریخ جهان",
+    "category": "تاریخ",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب تاریخ جهان صحبت کنیم",
+    "date": "2026-11-06",
+    "path": "articles/history/world-history.md"
+  },
+  {
+    "title": "فلسفه غرب",
+    "category": "فلسفه",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب فلسفه غرب صحبت کنیم",
+    "date": "2026-11-05",
+    "path": "articles/philosophy/western.md"
+  },
+  {
+    "title": "فلسفه اسلامی",
+    "category": "فلسفه",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب فلسفه اسلامی صحبت کنیم",
+    "date": "2026-11-04",
+    "path": "articles/philosophy/islamic.md"
+  },
+  {
+    "title": "منطق",
+    "category": "فلسفه",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب منطق صحبت کنیم",
+    "date": "2026-11-03",
+    "path": "articles/philosophy/logic.md"
+  },
+  {
+    "title": "معرفت‌شناسی",
+    "category": "فلسفه",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب معرفت‌شناسی صحبت کنیم",
+    "date": "2026-11-02",
+    "path": "articles/philosophy/epistemology.md"
+  },
+  {
+    "title": "ادبیات کلاسیک",
+    "category": "ادبیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب ادبیات کلاسیک صحبت کنیم",
+    "date": "2026-11-01",
+    "path": "articles/literature/classical.md"
+  },
+  {
+    "title": "شعر فارسی",
+    "category": "ادبیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب شعر فارسی صحبت کنیم",
+    "date": "2026-10-31",
+    "path": "articles/literature/persian-poetry.md"
+  },
+  {
+    "title": "ادبیات داستانی",
+    "category": "ادبیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب ادبیات داستانی صحبت کنیم",
+    "date": "2026-10-30",
+    "path": "articles/literature/fiction.md"
+  },
+  {
+    "title": "نقد ادبی",
+    "category": "ادبیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب نقد ادبی صحبت کنیم",
+    "date": "2026-10-29",
+    "path": "articles/literature/literary-criticism.md"
+  },
+  {
+    "title": "زبان‌شناسی",
+    "category": "زبان‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب زبان‌شناسی صحبت کنیم",
+    "date": "2026-10-28",
+    "path": "articles/linguistics/linguistics.md"
+  },
+  {
+    "title": "آواشناسی",
+    "category": "زبان‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب آواشناسی صحبت کنیم",
+    "date": "2026-10-27",
+    "path": "articles/linguistics/phonetics.md"
+  },
+  {
+    "title": "نحو",
+    "category": "زبان‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب نحو صحبت کنیم",
+    "date": "2026-10-26",
+    "path": "articles/linguistics/syntax.md"
+  },
+  {
+    "title": "معناشناسی",
+    "category": "زبان‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب معناشناسی صحبت کنیم",
+    "date": "2026-10-25",
+    "path": "articles/linguistics/semantics.md"
+  },
+  {
+    "title": "جامعه‌شناسی",
+    "category": "جامعه‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب جامعه‌شناسی صحبت کنیم",
+    "date": "2026-10-24",
+    "path": "articles/sociology/sociology.md"
+  },
+  {
+    "title": "جامعه‌شناسی شهری",
+    "category": "جامعه‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب جامعه‌شناسی شهری صحبت کنیم",
+    "date": "2026-10-23",
+    "path": "articles/sociology/urban.md"
+  },
+  {
+    "title": "جامعه‌شناسی فرهنگی",
+    "category": "جامعه‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب جامعه‌شناسی فرهنگی صحبت کنیم",
+    "date": "2026-10-22",
+    "path": "articles/sociology/cultural.md"
+  },
+  {
+    "title": "جامعه‌شناسی خانواده",
+    "category": "جامعه‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب جامعه‌شناسی خانواده صحبت کنیم",
+    "date": "2026-10-21",
+    "path": "articles/sociology/family.md"
+  },
+  {
+    "title": "حقوق مدنی",
+    "category": "حقوق",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب حقوق مدنی صحبت کنیم",
+    "date": "2026-10-20",
+    "path": "articles/law/civil-law.md"
+  },
+  {
+    "title": "حقوق کیفری",
+    "category": "حقوق",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب حقوق کیفری صحبت کنیم",
+    "date": "2026-10-19",
+    "path": "articles/law/criminal-law.md"
+  },
+  {
+    "title": "حقوق بین‌الملل",
+    "category": "حقوق",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب حقوق بین‌الملل صحبت کنیم",
+    "date": "2026-10-18",
+    "path": "articles/law/international-law.md"
+  },
+  {
+    "title": "حقوق اساسی",
+    "category": "حقوق",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب حقوق اساسی صحبت کنیم",
+    "date": "2026-10-17",
+    "path": "articles/law/constitutional-law.md"
+  },
+  {
+    "title": "مدیریت بازاریابی",
+    "category": "مدیریت",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب مدیریت بازاریابی صحبت کنیم",
+    "date": "2026-10-16",
+    "path": "articles/management/marketing.md"
+  },
+  {
+    "title": "مدیریت مالی",
+    "category": "مدیریت",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب مدیریت مالی صحبت کنیم",
+    "date": "2026-10-15",
+    "path": "articles/management/financial-management.md"
+  },
+  {
+    "title": "مدیریت منابع انسانی",
+    "category": "مدیریت",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب مدیریت منابع انسانی صحبت کنیم",
+    "date": "2026-10-14",
+    "path": "articles/management/hrm.md"
+  },
+  {
+    "title": "مدیریت استراتژیک",
+    "category": "مدیریت",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب مدیریت استراتژیک صحبت کنیم",
+    "date": "2026-10-13",
+    "path": "articles/management/strategic-management.md"
+  },
+  {
+    "title": "طراحی الگوریتم",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب طراحی الگوریتم صحبت کنیم",
+    "date": "2026-10-12",
+    "path": "articles/computer/algorithm-design.md"
+  },
+  {
+    "title": "سیستم‌های عامل",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب سیستم‌های عامل صحبت کنیم",
+    "date": "2026-10-11",
+    "path": "articles/computer/operating-systems.md"
+  },
+  {
+    "title": "مهندسی نرم‌افزار",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب مهندسی نرم‌افزار صحبت کنیم",
+    "date": "2026-10-10",
+    "path": "articles/computer/software-engineering.md"
+  },
+  {
+    "title": "امنیت اطلاعات",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب امنیت اطلاعات صحبت کنیم",
+    "date": "2026-10-09",
+    "path": "articles/computer/security.md"
+  },
+  {
+    "title": "هندسه تحلیلی",
+    "category": "ریاضیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب هندسه تحلیلی صحبت کنیم",
+    "date": "2026-10-08",
+    "path": "articles/math/analytic-geometry.md"
+  },
+  {
+    "title": "معادلات دیفرانسیل",
+    "category": "ریاضیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب معادلات دیفرانسیل صحبت کنیم",
+    "date": "2026-10-07",
+    "path": "articles/math/differential-equations.md"
+  },
+  {
+    "title": "نظریه اعداد",
+    "category": "ریاضیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب نظریه اعداد صحبت کنیم",
+    "date": "2026-10-06",
+    "path": "articles/math/number-theory.md"
+  },
+  {
+    "title": "آنالیز ریاضی",
+    "category": "ریاضیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب آنالیز ریاضی صحبت کنیم",
+    "date": "2026-10-05",
+    "path": "articles/math/analysis.md"
+  },
+  {
+    "title": "اخترفیزیک",
+    "category": "فیزیک",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب اخترفیزیک صحبت کنیم",
+    "date": "2026-10-04",
+    "path": "articles/physics/astrophysics.md"
+  },
+  {
+    "title": "فیزیک حالت جامد",
+    "category": "فیزیک",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب فیزیک حالت جامد صحبت کنیم",
+    "date": "2026-10-03",
+    "path": "articles/physics/solid-state.md"
+  },
+  {
+    "title": "فیزیک ذرات",
+    "category": "فیزیک",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب فیزیک ذرات صحبت کنیم",
+    "date": "2026-10-02",
+    "path": "articles/physics/particle-physics.md"
+  },
+  {
+    "title": "شیمی تجزیه",
+    "category": "شیمی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب شیمی تجزیه صحبت کنیم",
+    "date": "2026-10-01",
+    "path": "articles/chemistry/analytical.md"
+  },
+  {
+    "title": "شیمی پلیمر",
+    "category": "شیمی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب شیمی پلیمر صحبت کنیم",
+    "date": "2026-09-30",
+    "path": "articles/chemistry/polymer.md"
+  },
+  {
+    "title": "میکروبیولوژی",
+    "category": "زیست‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب میکروبیولوژی صحبت کنیم",
+    "date": "2026-09-29",
+    "path": "articles/biology/microbiology.md"
+  },
+  {
+    "title": "زیست‌شناسی مولکولی",
+    "category": "زیست‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب زیست‌شناسی مولکولی صحبت کنیم",
+    "date": "2026-09-28",
+    "path": "articles/biology/molecular-biology.md"
+  },
+  {
+    "title": "تکامل",
+    "category": "زیست‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب تکامل صحبت کنیم",
+    "date": "2026-09-27",
+    "path": "articles/biology/evolution.md"
+  },
+  {
+    "title": "اقتصاد بین‌الملل",
+    "category": "اقتصاد",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب اقتصاد بین‌الملل صحبت کنیم",
+    "date": "2026-09-26",
+    "path": "articles/economics/international.md"
+  },
+  {
+    "title": "اقتصاد توسعه",
+    "category": "اقتصاد",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب اقتصاد توسعه صحبت کنیم",
+    "date": "2026-09-25",
+    "path": "articles/economics/development.md"
+  },
+  {
+    "title": "روان‌شناسی بالینی",
+    "category": "روان‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب روان‌شناسی بالینی صحبت کنیم",
+    "date": "2026-09-24",
+    "path": "articles/psychology/clinical.md"
+  },
+  {
+    "title": "روان‌شناسی تربیتی",
+    "category": "روان‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب روان‌شناسی تربیتی صحبت کنیم",
+    "date": "2026-09-23",
+    "path": "articles/psychology/educational.md"
+  },
+  {
+    "title": "تاریخ هنر",
+    "category": "تاریخ",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب تاریخ هنر صحبت کنیم",
+    "date": "2026-09-22",
+    "path": "articles/history/art-history.md"
+  },
+  {
+    "title": "تاریخ علم",
+    "category": "تاریخ",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب تاریخ علم صحبت کنیم",
+    "date": "2026-09-21",
+    "path": "articles/history/history-of-science.md"
+  },
+  {
+    "title": "فلسفه علم",
+    "category": "فلسفه",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب فلسفه علم صحبت کنیم",
+    "date": "2026-09-20",
+    "path": "articles/philosophy/philosophy-of-science.md"
+  },
+  {
+    "title": "اخلاق",
+    "category": "فلسفه",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب اخلاق صحبت کنیم",
+    "date": "2026-09-19",
+    "path": "articles/philosophy/ethics.md"
+  },
+  {
+    "title": "زیبایی‌شناسی",
+    "category": "فلسفه",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب زیبایی‌شناسی صحبت کنیم",
+    "date": "2026-09-18",
+    "path": "articles/philosophy/aesthetics.md"
+  },
+  {
+    "title": "ادبیات تطبیقی",
+    "category": "ادبیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب ادبیات تطبیقی صحبت کنیم",
+    "date": "2026-09-17",
+    "path": "articles/literature/comparative.md"
+  },
+  {
+    "title": "نمایش‌نامه‌نویسی",
+    "category": "ادبیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب نمایش‌نامه‌نویسی صحبت کنیم",
+    "date": "2026-09-16",
+    "path": "articles/literature/drama.md"
+  },
+  {
+    "title": "زبان‌شناسی اجتماعی",
+    "category": "زبان‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب زبان‌شناسی اجتماعی صحبت کنیم",
+    "date": "2026-09-15",
+    "path": "articles/linguistics/sociolinguistics.md"
+  },
+  {
+    "title": "کاربردشناسی",
+    "category": "زبان‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب کاربردشناسی صحبت کنیم",
+    "date": "2026-09-14",
+    "path": "articles/linguistics/pragmatics.md"
+  },
+  {
+    "title": "جامعه‌شناسی سیاسی",
+    "category": "جامعه‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب جامعه‌شناسی سیاسی صحبت کنیم",
+    "date": "2026-09-13",
+    "path": "articles/sociology/political.md"
+  },
+  {
+    "title": "جامعه‌شناسی دین",
+    "category": "جامعه‌شناسی",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب جامعه‌شناسی دین صحبت کنیم",
+    "date": "2026-09-12",
+    "path": "articles/sociology/religion.md"
+  },
+  {
+    "title": "حقوق تجارت",
+    "category": "حقوق",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب حقوق تجارت صحبت کنیم",
+    "date": "2026-09-11",
+    "path": "articles/law/commercial-law.md"
+  },
+  {
+    "title": "حقوق کار",
+    "category": "حقوق",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب حقوق کار صحبت کنیم",
+    "date": "2026-09-10",
+    "path": "articles/law/labor-law.md"
+  },
+  {
+    "title": "مدیریت پروژه",
+    "category": "مدیریت",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب مدیریت پروژه صحبت کنیم",
+    "date": "2026-09-09",
+    "path": "articles/management/project-management.md"
+  },
+  {
+    "title": "کارآفرینی",
+    "category": "مدیریت",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب کارآفرینی صحبت کنیم",
+    "date": "2026-09-08",
+    "path": "articles/management/entrepreneurship.md"
+  },
+  {
+    "title": "مدیریت زنجیره تأمین",
+    "category": "مدیریت",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب مدیریت زنجیره تأمین صحبت کنیم",
+    "date": "2026-09-07",
+    "path": "articles/management/supply-chain.md"
+  },
+  {
+    "title": "یادگیری عمیق",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب یادگیری عمیق صحبت کنیم",
+    "date": "2026-09-06",
+    "path": "articles/computer/deep-learning.md"
+  },
+  {
+    "title": "پردازش زبان طبیعی",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب پردازش زبان طبیعی صحبت کنیم",
+    "date": "2026-09-05",
+    "path": "articles/computer/nlp.md"
+  },
+  {
+    "title": "بینایی ماشین",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب بینایی ماشین صحبت کنیم",
+    "date": "2026-09-04",
+    "path": "articles/computer/computer-vision.md"
+  },
+  {
+    "title": "رایانش ابری",
+    "category": "علوم کامپیوتر",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب رایانش ابری صحبت کنیم",
+    "date": "2026-09-03",
+    "path": "articles/computer/cloud-computing.md"
+  },
+  {
+    "title": "بهینه‌سازی",
+    "category": "ریاضیات",
+    "desc": "در اینجا میخوایم در مورد موضوع خیلی جذاب بهینه‌سازی صحبت کنیم",
+    "date": "2026-09-02",
+    "path": "articles/math/optimization.md"
   }
 ]

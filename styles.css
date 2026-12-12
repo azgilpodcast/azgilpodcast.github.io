@@ -269,6 +269,49 @@ footer {
     font-size: 11px;
 }
 
+
+#pagination {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 30px auto;
+    max-width: 100%;
+    padding: 0 12px;
+}
+
+#pagination button {
+    min-width: 40px;
+    min-height: 40px;
+    padding: 8px 12px;
+
+    background: transparent;
+    border: 1px solid #387a50;
+    border-radius: 5px;
+
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+#pagination button:hover:not(:disabled) {
+    background: #387a50;
+    color: white;
+}
+
+#pagination button:disabled {
+    background: #387a50;
+    color: white;
+    cursor: default;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    
+}
+
 /* Tablet */
 
 @media (max-width: 768px) {
@@ -288,6 +331,17 @@ footer {
 /* Mobile */
 
 @media (max-width: 600px) {
+    #pagination {
+        gap: 5px;
+        margin: 24px auto;
+    }
+
+    #pagination button {
+        min-width: 36px;
+        min-height: 36px;
+        padding: 6px 9px;
+        font-size: 14px;
+    }
     .header {
         padding: 18px 20px;
         flex-wrap: wrap;
