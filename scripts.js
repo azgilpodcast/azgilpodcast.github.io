@@ -82,10 +82,8 @@ function renderArticles(category = null, page = 1) {
         pagination.appendChild(dots);
     }
 
-    // Previous
     addButton("قبلی →", current - 1, current === 1);
 
-    // Page numbers
     const pages = new Set([1, total]);
 
     for (let i = current - 1; i <= current + 1; i++) {
@@ -107,38 +105,9 @@ function renderArticles(category = null, page = 1) {
         previous = number;
     });
 
-    // Next
     addButton("← بعدی", current + 1, current === total);
 }
 
-
-
-
-
-
-function renderPage(page = 1) {
-    const container = document.getElementById("articles");
-    const pagination = document.getElementById("pagination");
-
-    const result = paginateArticles(page);
-
-    pagination.replaceChildren();
-    filtered = result.articles;
-    renderArticles();
-
-    for (let i = 1; i <= result.totalPages; i++) {
-        const button = document.createElement("button");
-
-        button.textContent = i;
-        button.disabled = i === result.currentPage;
-
-        button.addEventListener("click", () => {
-            renderPage(i);
-        });
-
-        pagination.appendChild(button);
-    }
-}
 
 
 async function loadArticles() {
