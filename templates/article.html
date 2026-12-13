@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+
+    <main>
+	    <h1>{{ article.title }}</h1>
+	    <small>{{ article.date }}</small>
+	    <div class="article-content">
+		{{ article.content | safe }}
+	    </div>
+    </main>
+
+{% endblock %}

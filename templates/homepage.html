@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block content %}
+
+        <section class="hero">
+            <span class="eyebrow">یک گوشه از جهان، با نگاهی متفاوت</span>
+
+            <h1>برای چیزهایی که<br>ارزش <span>فکر کردن</span> دارند.</h1>
+
+            <p>
+                از دنیای کامپیوتر و ریاضیات تا هنر، ادبیات
+                و طبیعت همیشه‌سبز گیلان.
+            </p>
+
+            <a href="#articles" class="hero-link">خواندن نوشته‌ها ←</a>
+
+            <div class="hero-decoration">01 / 26</div>
+        </section>
+
+        <section class="categories" id="categories">
+            <div>
+            {% for category in categories %}
+	        <a href="{{ base_url }}{{ category.url }}">
+            	{{ category.name }}
+        	</a>
+	    {% endfor %}
+            </div>
+        </section>
+
+
+	<div id="search">
+	    <input
+		type="search"
+		id="search-input"
+		placeholder="جستجوی مقالات..."
+	    >
+	</div>
+        <section class="articles">
+	<h2 id="catLabel">همه‌ی نوشته‌ها</h2>
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">از دفتر یادداشت ما</span>
+                </div>
+            </div>
+	    <div id="articles">
+	    {% for article in articles %}
+	<article class="article">
+		<span class="article-number">•</span>
+                <div>
+		    <span class="article-category">{{ article.category }}</span>
+		    <h3>
+		    <a href="{{ base_url }}{{ article.url }}">{{ article.title }}</a>
+		    </h3>
+		    <p>
+		    {{ article.description }}
+		    </p>
+                </div>
+		<span class="article-date">{{ article.description }}</span>
+        </article>
+	{% endfor %}
+	    </div>
+	    <div id="pagination"></div>
+
+        </section>
+
+        <section class="about" id="about">
+            <span class="eyebrow">کمی درباره‌ی ما</span>
+            <h2>کنجکاوی، نقطه‌ی شروع همه‌چیز است.</h2>
+            <p>
+                اینجا فضایی برای پرسیدن، آموختن و به اشتراک گذاشتن
+                است؛ جایی میان منطق کامپیوتر، لطافت هنر و
+                سبزی طبیعت گیلان.
+            </p>
+        </section>
+{% endblock %}

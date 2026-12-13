@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}
+{{ category }} | {{ site_name }}
+{% endblock %}
+
+{% block content %}
+
+<section class="articles">
+	<h1 id="catLabel">{{ category }}</h1>
+            <div class="section-heading">
+                <div>
+			<span class="eyebrow">همه مقاله‌های {{ category }}</span>
+                </div>
+            </div>
+	    <div id="articles">
+	    {% for article in articles %}
+	<article class="article">
+		<span class="article-number">•</span>
+                <div>
+		    <span class="article-category">{{ article.category }}</span>
+		    <h3>
+		    <a href="{{ base_url }}{{ article.url }}">{{ article.title }}</a>
+		    </h3>
+		    <p>
+		    {{ article.description }}
+		    </p>
+                </div>
+		<span class="article-date">{{ article.description }}</span>
+        </article>
+	{% endfor %}
+	    </div>
+	    <div id="pagination"></div>
+
+        </section>
+
+{% endblock %}
